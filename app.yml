@@ -1,0 +1,7 @@
+settings:
+  APP_DISPLAY_NAME: Kiber.Chat
+  PRODUCTION_APP_NAME: Kiber.Chat
+  APP_GROUP_IDENTIFIER: group.chat.kiber.app
+  BASE_BUNDLE_IDENTIFIER: chat.kiber.app
+  ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: "colors/accent-color"
+  DEVELOPMENT_TEAM: 7J4U792NQT
